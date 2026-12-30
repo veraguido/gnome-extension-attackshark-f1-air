@@ -1,0 +1,3 @@
+# Attack Shark / Compx (VID 3554) mice: give the logged-in user access to the
+# hidraw nodes so the web driver (WebHID in Chrome/Chromium) can configure them.
+KERNEL=="hidraw*", ATTRS{idVendor}=="3554", TAG+="uaccess"

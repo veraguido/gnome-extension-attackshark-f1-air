@@ -1,0 +1,27 @@
+/* Panel layout: [mouse]  [battery][NN%]
+ * The theme gives .system-status-icon 6px padding + 4px margin per side, so
+ * these icons use their own classes with tighter spacing. */
+#panel .panel-button .attackshark-mouse-icon {
+    icon-size: 1.091em;     /* same size as other panel icons */
+    padding: 0;
+    margin: 0 5px 0 4px;
+}
+
+#panel .panel-button .attackshark-battery-icon {
+    icon-size: 0.8em;
+    padding: 0;
+    margin: 0;
+}
+
+.attackshark-battery-label {
+    padding-left: 1px;
+    padding-right: 4px;
+}
+
+.attackshark-battery-low {
+    color: #ff5555;
+}
+
+.attackshark-title {
+    font-weight: bold;
+}

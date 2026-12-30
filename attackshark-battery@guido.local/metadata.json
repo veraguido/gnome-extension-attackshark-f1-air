@@ -1,0 +1,16 @@
+{
+  "uuid": "attackshark-battery@guido.local",
+  "name": "Attack Shark F1 Air",
+  "description": "Battery level, low-battery notifications, DPI stage and polling rate switching for the Attack Shark F1 Air (Compx 2.4G) mouse, in the top panel.",
+  "version": 2,
+  "shell-version": [
+    "51",
+    "50",
+    "49",
+    "48",
+    "47",
+    "46",
+    "45"
+  ],
+  "url": ""
+}
